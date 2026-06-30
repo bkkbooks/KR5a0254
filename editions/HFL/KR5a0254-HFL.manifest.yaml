@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0254/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0254/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金闕帝君三元真一經
+  date: '2015-08-28 23:43:29.945616'
+  source:
+    repository: kanripo
+    path: KR5a0254
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0254_000-HFL.yaml, hash: 'sha256:a3cd850b73cf0d5f3fa61648e6d26b594c54018c65587f5ed4b2dd6345ac9c87'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0254_000-HFL.markers.yaml, hash: 'sha256:732f2b895e1eeb4864fadbc702bac08e17d0ea03bd022132fb2b9ba434a8e5b2'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0254_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 2218
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:c9b35467b48077f3dcf429c41d6ad141ae6ad76ed22c6a77bfde622036c8052b
